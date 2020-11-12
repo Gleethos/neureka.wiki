@@ -57,19 +57,19 @@ So let's prepare a snack :
 
 ```
 Tsr X = new Tsr(
-    new double[][]{
-     {0.6667, 1.0000},
-     {0.3333, 0.5556},
-     {1.0000, 0.6667}
-    }
-)
+        new double[][]{
+            {0.6667, 1.0000},
+            {0.3333, 0.5556},
+            {1.0000, 0.6667}
+        }
+    );
 Tsr y = new Tsr(
         new double[][]{
             {0.9200},
             {1.0000},
             {0.8900}
         }
-)
+    );
 ```
 If you want to know more about feeding data into your tensors consider looking at the "FileDevice" class.
 
@@ -137,7 +137,7 @@ public Tsr<?> forwardAndBackward( Tsr x )
 Let's train it over 100 epochs :
 
 ``` 
-for ( int i=0; i<100; i++ ) {
+for ( int i = 0; i < 100; i++ ) {
     Tsr loss = forwardAndBackward(X);
     System.out.println(loss);
 }
