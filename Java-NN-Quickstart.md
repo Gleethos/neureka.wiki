@@ -84,7 +84,7 @@ Tsr W1 = new Tsr(
             {-1.4020, -1.0129,  0.6256}
         }
     ).setRqsGradient(true);
-def W2 = new Tsr(
+Tsr W2 = new Tsr(
         new double[][]{
             {1.8095},
             {-0.4269},
