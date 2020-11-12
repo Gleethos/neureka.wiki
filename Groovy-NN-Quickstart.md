@@ -19,7 +19,7 @@ Neureka.instance().settings().autograd().setIsApplyingGradientWhenRequested( fal
 Neureka.instance().settings().autograd().setIsApplyingGradientWhenTensorIsUsed( false )
 Neureka.instance().settings().autograd().setIsRetainingPendingErrorForJITProp( false )
 ```
-Do do not need to know what these settings mean for what follows. <br>
+You do not need to know what these settings mean for what follows. <br>
 So know that Neureka is configured properly let's continue with our neural network endeavour :
 
 ---
