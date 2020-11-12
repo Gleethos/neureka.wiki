@@ -4,7 +4,7 @@
 
 ## 1. Configuration ##
 
-Before starting working with tensors it might be useful
+Before working with tensors it might be useful
 to configure Neureka to fit your needs. <br>
 Accessing settings can be done as follows :
 ```
@@ -20,7 +20,7 @@ Neureka.instance().settings().autograd().setIsApplyingGradientWhenTensorIsUsed( 
 Neureka.instance().settings().autograd().setIsRetainingPendingErrorForJITProp( false );
 ```
 Do do not need to know what these settings mean for what follows. <br>
-So know that Neureka is configured properly let's continue with our neural network endeavour :
+So now that Neureka is configured properly let's continue with our neural network endeavour :
 
 ---
 
