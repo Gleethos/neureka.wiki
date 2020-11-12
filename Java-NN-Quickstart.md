@@ -11,7 +11,7 @@ Accessing settings can be done as follows :
 Settings settings = Neureka.instance().settings();
 ```
 There is a lot of detail to the different types of settings 
-that can be adjusted, however let's just look at the most import start configuration :
+that can be adjusted, however let's just look at the most important start configuration :
 ```
 Neureka.instance().reset(); // First we reset everything, just in case! 👍 
 // Then we use the following autograd settings :
