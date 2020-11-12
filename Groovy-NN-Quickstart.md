@@ -73,6 +73,11 @@ If you want to know more about feeding data into your tensors consider looking a
 
 ## 4. Weights ##
 
+For this network we are going to need 2 weight tensors : <br>
+First we need a 2 by 3 matrix for the weights between the input layer and the hidden layer.
+This weight matrix shall be called `W1`
+Besides that we then create the second weight tensor which is a 3 by 1 matrix named `W2`.
+
 ```
 def W1 = new Tsr(
         [[-1.1843,  0.0146, -1.4647],
