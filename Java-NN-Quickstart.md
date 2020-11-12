@@ -35,7 +35,7 @@ However!
 What if you want them to run on your GPU?
 In that case we have to use the "Device" interface to get a device on which our tensors ought to live :
 ```
-Device device = Device.find('first gpu');
+Device device = Device.find("first gpu");
 ```
 Devices are components of tensors and tensors are elements of a device.
 Therefore we can marry instances of these two types via the following two ways :
