@@ -13,10 +13,7 @@ Consequently there is a useful Device implementation which
 will fulfill this requirement. <br>
 The "FileDevice" class can be instantiated via a
 factory method by passing a String expression containing a path :
-
-```java
-    def device = FileDevice.instance('my/relative/path/to/a/directory');
-```
+ 
 
 ```java
     Device device = FileDevice.instance("my/relative/path/to/a/directory");
@@ -26,32 +23,6 @@ File devices manage directories, meaning that one FileDevice instance uniquely h
 tensors stored in this directory (excluding subdirectories).<br>
 <br>
 The following code shows how to store tensors on a file device :
-
-```java
-    // Creating a device which manages the directory targeted by a given path :
-    def device = FileDevice.instance( 'my/relative/path/to/directory' )
-
-    // ... and a tensor which we want to persist :
-    Tsr a = new Tsr([2, 4, 3], 4)
-
-    // Initially the device does not know about the tensor "a" :
-    assert !device.contains(a)
-
-    // But when we store it on the file device...
-    device.store( a, 'tensor-name.idx' ) // 'device.store( a )' if the name should be generated...
-
-    // ... then the tensor exists as an "idx" file :
-    assert new File( 'my/relative/path/to/directory/' + 'tensor-name.idx' ).exists()
-
-    // ... and the RAM will be freed ...
-    assert a.data == null
-
-    // If we want to delete the tensor from the device then we call the following :
-    device.free( a )
-
-    // ... and the file is gone :
-    assert !new File( 'my/relative/path/to/directory/' + 'tensor-name.idx' ).exists()
-```
 
 ```java
     // Creating a device which manages the directory targeted by a given path :
@@ -82,14 +53,7 @@ The following code shows how to store tensors on a file device :
 
 Tensors stored on a file device or any other device for that matter can be restored by calling the "restore" method.<br>
 On the other hand the "free" method will delete the underlying file of a given tensor.
-
-```java
-    device.restore( myTensor ) // Loads the tensor but does not delete the file.
-
-    device.free( myOtherTensor ) // Deletes the provided tensor (If stored on the file device).
-
-```
-
+ 
 ```java
     device.restore( myTensor ); // Loads the tensor but does not delete the file.
 
