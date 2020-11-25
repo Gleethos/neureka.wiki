@@ -1,18 +1,18 @@
 
-# IO wit the File Device #
+# IO with the File Device #
 
-            The abstraction provided by the "Device" interface
-            does not necessitate that concrete implementations
-            represent accelerator hardware. <br>
-            Generally speaking a device is a thing that
-            stores tensors and optionally also handles "ExecutionCall" instances.
-            Therefore, an implementation might also represent a simple
-            storage device like your local SSD ord HDD...
+The abstraction provided by the "Device" interface
+does not necessitate that concrete implementations
+represent accelerator hardware. <br>
+Generally speaking a device is a thing that
+stores tensors and optionally also handles "ExecutionCall" instances.
+Therefore, an implementation might also represent a simple
+storage device like your local SSD or HDD...
 
-            Consequently there is a useful Device implementation which
-            will fulfill this requirement. <br>
-            The "FileDevice" class can be instantiated via a
-            factory method by passing a String expression containing a path :
+Consequently there is a useful Device implementation which
+will fulfill this requirement. <br>
+The "FileDevice" class can be instantiated via a
+factory method by passing a String expression containing a path :
 
 ```
     def device = FileDevice.instance('my/relative/path/to/a/directory');
@@ -22,11 +22,10 @@
     Device device = FileDevice.instance("my/relative/path/to/a/directory");
 ```
 
-
-            File devices manage directories, meaning that one FileDevice instance uniquely handles
-            tensors stored in this directory (excluding subdirectories).<br>
-            <br>
-            The following code shows how to store tensors on a file device :
+File devices manage directories, meaning that one FileDevice instance uniquely handles
+tensors stored in this directory (excluding subdirectories).<br>
+<br>
+The following code shows how to store tensors on a file device :
 
 ```
     // Creating a device which manages the directory targeted by a given path :
@@ -81,10 +80,8 @@
 
 ```
 
-
-            Tensors stored on a file device or any other device for that matter can be restored by calling
-            the "restore" method.<br>
-            On the other hand the "free" method will delete the underlying file of a given tensor.
+Tensors stored on a file device or any other device for that matter can be restored by calling the "restore" method.<br>
+On the other hand the "free" method will delete the underlying file of a given tensor.
 
 ```
     device.restore( myTensor ) // Loads the tensor but does not delete the file.
@@ -100,8 +97,7 @@
 
 ```
 
-            Contrary to other device implementations however, the FileDevice instance will not delete
-            the underlying data source (in this case a file) which stores the recently restored tensor.<br>
-            This is because contrary to let's say an OpenCLDevice the whole purpose of the FileDevice
+Contrary to other device implementations however, the FileDevice instance will not delete the underlying data source (in this case a file) which stores the recently restored tensor.<br>
+This is because contrary to let's say an OpenCLDevice the whole purpose of the FileDevice
 
 
