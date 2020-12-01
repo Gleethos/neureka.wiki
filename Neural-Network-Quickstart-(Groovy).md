@@ -7,12 +7,12 @@
 Before working with tensors it might be useful
 to configure Neureka to fit your needs. <br>
 Accessing settings can be done as follows :
-```java
+```groovy
 def settings = Neureka.instance().settings()
 ```
 There is a lot of detail to the different types of settings 
 that can be adjusted, however let's just look at the most important start configuration :
-```java
+```groovy
 Neureka.instance().reset() // First we reset everything, just in case! 👍 
 // Then we use the following autograd settings :
 Neureka.instance().settings().autograd().setIsApplyingGradientWhenRequested( false ) 
@@ -34,16 +34,16 @@ The answer to this question is usually quite simple :
 However!
 What if you want them to run on your GPU?
 In that case we have to use the "Device" interface to get a device on which our tensors ought to live :
-```java
+```groovy
 def device = Device.find('first gpu')
 ```
 Devices are components of tensors and tensors are elements of a device.
 Therefore we can marry instances of these two types via the following two ways :
-```java
+```groovy
 device.store( myTensor )
 ```
 or 
-```java
+```groovy
 myTensor.set( device )
 ```
 For simplicity reasons the next steps will not include the Device type when handling tensors.
@@ -55,7 +55,7 @@ For simplicity reasons the next steps will not include the Device type when hand
 Neural networks are known for their hunger for data.
 So let's prepare a snack :
 
-```java
+```groovy
 def X = new Tsr(
     [[0.6667, 1.0000],
      [0.3333, 0.5556],
@@ -78,7 +78,7 @@ First we need a 2 by 3 matrix for the weights between the input layer and the hi
 This weight matrix shall be called `W1`
 Besides that we then create the second weight tensor which is a 3 by 1 matrix named `W2`.
 
-```java
+```groovy
 def W1 = new Tsr(
         [[-1.1843,  0.0146, -1.4647],
          [-1.4020, -1.0129,  0.6256]]
@@ -97,7 +97,7 @@ def W2 = new Tsr(
 The last setup step is the activation function.
 For this little quickstart we will use the sigmoid activation function 👍 
 
-```java
+```groovy
 def sig = Function.create('sig(I[0])')
 ```
 
@@ -105,7 +105,7 @@ def sig = Function.create('sig(I[0])')
 
 ## 6. Finally! A neural network! 😃  ##
 
-```java
+```groovy
 def errors = []
 def losses = []
 
@@ -133,7 +133,7 @@ def forwardAndBackward = ( Tsr x ) ->
 
 Let's train it over 100 epochs :
 
-```java
+```groovy
 100.times {
     def loss = forwardAndBackward(X)
     print(loss)
