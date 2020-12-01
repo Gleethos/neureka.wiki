@@ -14,7 +14,7 @@ will fulfill this requirement. <br>
 The "FileDevice" class can be instantiated via a
 factory method by passing a String expression containing a path :
 
-```java
+```groovy
     def device = FileDevice.instance('my/relative/path/to/a/directory')
 ```
  
@@ -23,7 +23,7 @@ tensors stored in this directory (excluding subdirectories).<br>
 <br>
 The following code shows how to store tensors on a file device :
 
-```java
+```groovy
     // Creating a device which manages the directory targeted by a given path :
     def device = FileDevice.instance( 'my/relative/path/to/directory' )
 
@@ -52,7 +52,7 @@ The following code shows how to store tensors on a file device :
 Tensors stored on a file device or any other device for that matter can be restored by calling the "restore" method.<br>
 On the other hand the "free" method will delete the underlying file of a given tensor.
 
-```java
+```groovy
     device.restore( myTensor ) // Loads the tensor but does not delete the file.
 
     device.free( myOtherTensor ) // Deletes the provided tensor (If stored on the file device).
