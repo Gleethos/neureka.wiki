@@ -1,4 +1,4 @@
-# Welcome to the Neureka Wiki!
+# Welcome to the Neureka Wiki! :book: #
 
 ---
 
