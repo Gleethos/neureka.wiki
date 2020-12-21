@@ -92,3 +92,10 @@ assert (a-b).toString() == "(3x2):[0.0+0.0i, -1.0+1.0i, 1.0-1.0i, 0.0+0.0i, 2.0-
 assert (a*b).toString() == "(3x2):[0.0+0.0i, 0.0+1.0i, 0.0+1.0i, 0.0+2.0i, 0.0+4.0i, 0.0+5.0i]"
 
 ```
+
+This feature currently only work for elementwise operations.<br>
+In future versions linear operations will be supported as well.<br>
+<br>
+One important note that has to be kept in mind when using this feature
+is that is substantially slower than operations in conventional (primitive)
+data types.
