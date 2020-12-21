@@ -1,1 +1,5 @@
-Welcome to the neureka wiki!
+# Welcome to the Neureka Wiki!
+
+---
+
+
