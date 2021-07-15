@@ -66,16 +66,16 @@ Let's just initialize them for 2D tensors and let them be points
 which are also the indices of the tensors.
 
 ```java
-Tsr<ComplexNumber> a = new Tsr&#60;&#62;(
-        new int[]{ 3, 2 },
-        DataType.of( ComplexNumber.class ),
-        ( int i, int[] idx ) -> new ComplexNumber( idx[0], idx[1] )
-);
-Tsr<ComplexNumber> b = new Tsr&#60;&#62;(
-        new int[]{ 3, 2 },
-        DataType.of( ComplexNumber.class ),
-        ( int i, int[] idx ) -> new ComplexNumber( idx[1], idx[0] )
-);
+Tsr<ComplexNumber> a = Tsr.of(
+                            new int[]{ 3, 2 },
+                            DataType.of( ComplexNumber.class ),
+                            ( int i, int[] idx ) -> new ComplexNumber( idx[0], idx[1] )
+                        );
+Tsr<ComplexNumber> b = Tsr.of(
+                            new int[]{ 3, 2 },
+                            DataType.of( ComplexNumber.class ),
+                            ( int i, int[] idx ) -> new ComplexNumber( idx[1], idx[0] )
+                        );
 ```
 
 And as expected, when doing calculations on these two tensors
