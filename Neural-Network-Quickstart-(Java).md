@@ -56,20 +56,20 @@ Neural networks are known for their hunger for data.
 So let's prepare a snack :
 
 ```java
-Tsr X = new Tsr(
-        new double[][]{
-            {0.6667, 1.0000},
-            {0.3333, 0.5556},
-            {1.0000, 0.6667}
-        }
-    );
-Tsr y = new Tsr(
-        new double[][]{
-            {0.9200},
-            {1.0000},
-            {0.8900}
-        }
-    );
+Tsr X = Tsr.of(
+            new double[][]{
+                {0.6667, 1.0000},
+                {0.3333, 0.5556},
+                {1.0000, 0.6667}
+            }
+        );
+Tsr y = Tsr.of(
+            new double[][]{
+                {0.9200},
+                {1.0000},
+                {0.8900}
+            }
+        );
 ```java
 If you want to know more about feeding data into your tensors consider looking at the "FileDevice" class.
 
@@ -83,19 +83,19 @@ This weight matrix shall be called `W1`
 Besides that we then create the second weight tensor which is a 3 by 1 matrix named `W2`.
 
 ```java
-Tsr W1 = new Tsr(
-        new double[][]{
-            {-1.1843,  0.0146, -1.4647},
-            {-1.4020, -1.0129,  0.6256}
-        }
-    ).setRqsGradient(true);
-Tsr W2 = new Tsr(
-        new double[][]{
-            {1.8095},
-            {-0.4269},
-            {-1.1110}
-        }
-    ).setRqsGradient(true);
+Tsr W1 = Tsr.of(
+            new double[][]{
+                {-1.1843,  0.0146, -1.4647},
+                {-1.4020, -1.0129,  0.6256}
+            }
+         ).setRqsGradient(true);
+Tsr W2 = Tsr.of(
+            new double[][]{
+                {1.8095},
+                {-0.4269},
+                {-1.1110}
+            }
+         ).setRqsGradient(true);
 ```
 
 ---
