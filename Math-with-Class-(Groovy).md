@@ -68,16 +68,16 @@ Let's just initialize them for 2D tensors and let them be points
 which are also the indices of the tensors.
 
 ```groovy
-Tsr a = new Tsr(
-        [ 3, 2 ],
-        DataType.of( ComplexNumber.class ),
-        ( int i, int[] idx ) -> new ComplexNumber( idx[0], idx[1] )
-)
-Tsr b = new Tsr(
-        [ 3, 2 ],
-        DataType.of( ComplexNumber.class ),
-        ( int i, int[] idx ) -> new ComplexNumber( idx[1], idx[0] )
-)
+Tsr a = Tsr.of(
+            [ 3, 2 ],
+            DataType.of( ComplexNumber.class ),
+            ( int i, int[] idx ) -> new ComplexNumber( idx[0], idx[1] )
+        )
+Tsr b = Tsr.of(
+            [ 3, 2 ],
+            DataType.of( ComplexNumber.class ),
+            ( int i, int[] idx ) -> new ComplexNumber( idx[1], idx[0] )
+        )
 ```
 
 And as expected, when doing calculations on these two tensors
