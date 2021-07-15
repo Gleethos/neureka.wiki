@@ -56,12 +56,12 @@ Neural networks are known for their hunger for data.
 So let's prepare a snack :
 
 ```groovy
-def X = new Tsr(
+def X = Tsr.of(
     [[0.6667, 1.0000],
      [0.3333, 0.5556],
      [1.0000, 0.6667]]
 )
-def y = new Tsr(
+def y = Tsr.of(
         [[0.9200],
          [1.0000],
          [0.8900]]
@@ -79,15 +79,15 @@ This weight matrix shall be called `W1`
 Besides that we then create the second weight tensor which is a 3 by 1 matrix named `W2`.
 
 ```groovy
-def W1 = new Tsr(
-        [[-1.1843,  0.0146, -1.4647],
-         [-1.4020, -1.0129,  0.6256]]
-    ).setRqsGradient(true)
-def W2 = new Tsr(
-        [[ 1.8095],
-         [-0.4269],
-         [-1.1110]]
-    ).setRqsGradient(true)
+def W1 = Tsr.of(
+            [[-1.1843,  0.0146, -1.4647],
+             [-1.4020, -1.0129,  0.6256]]
+         ).setRqsGradient(true)
+def W2 = Tsr.of(
+            [[ 1.8095],
+             [-0.4269],
+             [-1.1110]]
+         ).setRqsGradient(true)
 ```
 
 ---
