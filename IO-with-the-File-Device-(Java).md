@@ -26,7 +26,7 @@ The following code shows how to store tensors on a file device :
 
 ```java
     // Creating a device which manages the directory targeted by a given path :
-    Device device = FileDevice.instance( "my/relative/path/to/directory" );
+    Device device = FileDevice.at( "my/relative/path/to/directory" );
 
     // ... and a tensor which we want to persist :
     Tsr a = Tsr.of([2, 4, 3], 4);
