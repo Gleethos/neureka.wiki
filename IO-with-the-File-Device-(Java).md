@@ -16,7 +16,7 @@ factory method by passing a String expression containing a path :
  
 
 ```java
-    Device device = FileDevice.instance("my/relative/path/to/a/directory");
+    Device device = FileDevice.at("my/relative/path/to/a/directory");
 ```
 
 File devices manage directories, meaning that one FileDevice instance uniquely handles
