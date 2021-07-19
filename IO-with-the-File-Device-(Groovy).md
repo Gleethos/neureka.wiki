@@ -15,7 +15,7 @@ The "FileDevice" class can be instantiated via a
 factory method by passing a String expression containing a path :
 
 ```groovy
-    def device = FileDevice.instance('my/relative/path/to/a/directory')
+    def device = FileDevice.at('my/relative/path/to/a/directory')
 ```
  
 File devices manage directories, meaning that one FileDevice instance uniquely handles
