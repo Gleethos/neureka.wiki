@@ -26,10 +26,10 @@ The following code shows how to store tensors on a file device :
 
 ```java
     // Creating a device which manages the directory targeted by a given path :
-    Device device = FileDevice.at( "my/relative/path/to/directory" );
+    Device<?> device = FileDevice.at( "my/relative/path/to/directory" );
 
     // ... and a tensor which we want to persist :
-    Tsr a = Tsr.of([2, 4, 3], 4);
+    Tsr<Double> a = Tsr.of([2, 4, 3], 4);
 
     // Initially the device does not know about the tensor "a" :
     assert !device.contains(a);
@@ -41,7 +41,7 @@ The following code shows how to store tensors on a file device :
     assert new File( "my/relative/path/to/directory/" + "tensor-name.idx" ).exists();
 
     // ... and the RAM will be freed ...
-    assert a.data == null;
+    assert a.getData() == null;
 
     // If we want to delete the tensor from the device then we call the following :
     device.free( a );
