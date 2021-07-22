@@ -69,13 +69,13 @@ which are also the indices of the tensors.
 
 ```groovy
 Tsr a = Tsr.of(
-            [ 3, 2 ],
             DataType.of( ComplexNumber.class ),
+            [ 3, 2 ],
             ( int i, int[] idx ) -> new ComplexNumber( idx[0], idx[1] )
         )
 Tsr b = Tsr.of(
-            [ 3, 2 ],
             DataType.of( ComplexNumber.class ),
+            [ 3, 2 ],
             ( int i, int[] idx ) -> new ComplexNumber( idx[1], idx[0] )
         )
 ```
