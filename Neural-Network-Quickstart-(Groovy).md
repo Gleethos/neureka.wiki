@@ -33,7 +33,7 @@ The answer to this question is usually quite simple :
 *By default, they are stored in primitive arrays on the JVM, so in your RAM!*
 However!
 What if you want them to run on your GPU?
-In that case we have to use the "Device" interface to get a device on which our tensors ought to live :
+In that case we have to use the `Device` interface to get a device on which our tensors ought to live :
 ```groovy
 def device = Device.find('first gpu')
 ```
@@ -46,7 +46,7 @@ or
 ```groovy
 myTensor.set( device )
 ```
-For simplicity reasons the next steps will not include the Device type when handling tensors.
+For simplicity reasons the next steps will not include the `Device` type when handling tensors.
 
 ---
 
@@ -67,7 +67,7 @@ def y = Tsr.of(
          [0.8900]]
 )
 ```
-If you want to know more about feeding data into your tensors consider looking at the "FileDevice" class.
+If you want to know more about feeding data into your tensors consider looking at the `FileDevice` class.
 
 ---
 
