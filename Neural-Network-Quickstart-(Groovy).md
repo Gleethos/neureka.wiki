@@ -98,7 +98,7 @@ The last setup step is the activation function.
 For this little quickstart we will use the sigmoid activation function 👍 
 
 ```groovy
-def sig = Function.create('sig(I[0])')
+def sig = Function.of('sig(I[0])')
 ```
 
 ---
