@@ -70,7 +70,7 @@ Tsr y = Tsr.of(
                 {0.8900}
             }
         );
-```java
+```
 If you want to know more about feeding data into your tensors consider looking at the "FileDevice" class.
 
 ---
