@@ -106,7 +106,7 @@ The last setup step is the activation function.
 For this little quickstart we will use the sigmoid activation function 👍 
 
 ```java
-Function sig = Function.create("sig(I[0])");
+Function sig = Function.of("sig(I[0])");
 ```
 
 ---
