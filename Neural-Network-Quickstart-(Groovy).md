@@ -44,7 +44,7 @@ device.store( myTensor )
 ```
 or 
 ```groovy
-myTensor.set( device )
+myTensor.to( device )
 ```
 For simplicity reasons the next steps will not include the `Device` type when handling tensors.
 
