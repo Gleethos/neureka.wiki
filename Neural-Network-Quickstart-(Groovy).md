@@ -111,9 +111,9 @@ def losses = []
 
 def forwardAndBackward = ( Tsr x ) ->
 { 
-    def z1 = x.dot(W1) 
+    def z1 = x.matMul(W1) 
     def hidden = sig(z1)  
-    def z2 = hidden.dot(W2) 
+    def z2 = hidden.matMul(W2) 
     def pred = sig(z2) 
     def error = (y - pred)
     errors.add(error.toString())
