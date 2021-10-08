@@ -119,9 +119,9 @@ private List<String> losses = new ArrayList<>();
 
 public Tsr<?> forwardAndBackward( Tsr x )
 { 
-    Tsr z1 = x.dot(W1);
+    Tsr z1 = x.matMul(W1);
     Tsr hidden = sig.call(z1);
-    Tsr z2 = hidden.dot(W2);
+    Tsr z2 = hidden.matMul(W2);
     Tsr pred = sig.call(z2);
     Tsr error = y.minus(pred);
     errors.add(error.toString());
