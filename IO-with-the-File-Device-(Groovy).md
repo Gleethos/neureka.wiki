@@ -1,6 +1,3 @@
-
-# IO with the File Device (Groovy) #
-
 The abstraction provided by the `Device` interface
 does not necessitate that concrete implementations
 represent accelerator hardware. <br>
