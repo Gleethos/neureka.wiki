@@ -38,7 +38,7 @@ The following code shows how to store tensors on a file device :
     assert new File( "my/relative/path/to/directory/" + "tensor-name.idx" ).exists();
 
     // ... and the RAM will be freed ...
-    assert a.getData() == null;
+    assert a.getUnsafe().getData() == null;
 
     // If we want to delete the tensor from the device then we call the following :
     device.free( a );
@@ -54,7 +54,7 @@ On the other hand the `free` method will delete the underlying file of a given t
 ```java
     device.restore( myTensor ); // Loads the tensor but does not delete the file.
 
-    device.free( myOtherTensor ); // Deletes the provided tensor (If stored on the file device).
+    device.free( myOtherTensor ); // Deletes the provided tensor (if stored on the file device).
 
 ```
 
