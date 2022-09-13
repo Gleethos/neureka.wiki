@@ -7,7 +7,7 @@ Accessing settings can be done as follows :
 Settings settings = Neureka.get().settings();
 ```
 
-## Autograd Configuration ##
+# Autograd Configuration #
 
 The following lines show the default configuration for the autograd system.
 You may want to adjust them to your needs. (For more information take a look at their documentation)
