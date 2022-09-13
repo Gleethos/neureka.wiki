@@ -10,17 +10,8 @@ Accessing settings can be done as follows :
 ```groovy
 def settings = Neureka.get().settings()
 ```
-There is a lot of detail to the different types of settings 
-that can be adjusted, however let's just look at the most important start configuration :
-```groovy
-Neureka.get().reset() // First we reset everything, just in case! 👍 
-// Then we use the following autograd settings :
-Neureka.get().settings().autograd().setIsApplyingGradientWhenRequested( false ) 
-Neureka.get().settings().autograd().setIsApplyingGradientWhenTensorIsUsed( false )
-Neureka.get().settings().autograd().setIsRetainingPendingErrorForJITProp( false )
-```
-You do not need to know what these settings mean for what follows. <br>
-So now that Neureka is configured properly let's continue with our neural network endeavour :
+
+For more information take a look at the settings documentation.
 
 ---
 
